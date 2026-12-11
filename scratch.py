@@ -1,0 +1,2 @@
+# Ariadna
+print('ok')
